@@ -34,6 +34,7 @@ public class Main {
    */
   public static void main(String[] args) throws IOException {
     System.out.println("test");
+    System.out.println("test 2");
 
     File configLocation = new File(args[1]); // JAVA-E0406
     BufferedReader configReader = null;
